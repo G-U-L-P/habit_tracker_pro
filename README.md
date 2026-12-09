@@ -5,6 +5,7 @@
 Made by **Dhruv J Prakash** (Owner and Author).
 
 ---
+NOTE  : Windows may show "Windows protected your PC" because the app isn't code-signed yet. Click **More info**, then **Run anyway**. The full source code is in this repository.
 
 ## Features
 
