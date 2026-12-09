@@ -1,0 +1,7 @@
+build/
+dist/
+__pycache__/
+*.pyc
+*.db
+gulp_settings.json
+gulp_assets/
