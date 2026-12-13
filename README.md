@@ -2,8 +2,6 @@
 
 **A stylish, fully customisable habit tracker for Windows.**
 
-Made by **Dhruv** (Owner and Author).
-
 ---
 NOTE  : Windows may show "Windows protected your PC" because the app isn't code-signed yet. Click **More info**, then **Run anyway**. The full source code is in this repository.
 
@@ -74,4 +72,4 @@ The G.U.L.P name, logo and icon are the work of Dhruv J Prakash.
 
 Found a bug or have an idea? Open an **Issue** on this repository.
 
-Made with care by **Dhruv J Prakash**.
+Made with care by **Dhruv**.
