@@ -2,7 +2,7 @@
 
 **A stylish, fully customisable habit tracker for Windows.**
 
-Made by **Dhruv J Prakash** (Owner and Author).
+Made by **Danny** (Owner and Author).
 
 ---
 NOTE  : Windows may show "Windows protected your PC" because the app isn't code-signed yet. Click **More info**, then **Run anyway**. The full source code is in this repository.
@@ -54,11 +54,11 @@ The finished app appears in `dist/GULP Habit Tracker/`.
 
 ## Copyright and License
 
-Copyright © 2026 **Dhruv J Prakash**. All rights reserved except as granted by the license below.
+Copyright © 2026 **Danny**. All rights reserved except as granted by the license below.
 
 This project is released under the **MIT License**. See the [LICENSE](LICENSE) file for the full text. In short, you may use, modify and share this software, but you must keep the copyright notice and credit the original author in all copies or substantial portions of it.
 
-The G.U.L.P name, logo and icon are the work of Dhruv J Prakash.
+The G.U.L.P name, logo and icon are the work of Danny.
 
 ---
 
@@ -74,4 +74,4 @@ The G.U.L.P name, logo and icon are the work of Dhruv J Prakash.
 
 Found a bug or have an idea? Open an **Issue** on this repository.
 
-Made with care by **Dhruv J Prakash**.
+Made with care by **Danny**.
